@@ -1,0 +1,12 @@
+Group {
+  Anchor: (Width: 400, Height: 200);
+  Background: #1a1a2e(0.95);
+  LayoutMode: Top;
+  Padding: (Full: 20);
+
+  Label #Title {
+    Text: "Absolute magic menu";
+    Anchor: (Height: 250);
+    Style: (FontSize: 24, TextColor: #ffffff, Alignment: Start);
+  }
+}
